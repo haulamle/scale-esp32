@@ -1,0 +1,25 @@
+.tools/
+build/
+QcmScale/config.h
+*.log
+*.exe
+.DS_Store
+.firmware-backups/
+
+QcmScale/business_config.h
+
+csv-backups/
+artifacts/ui/*.bmp
+
+# Local secrets and generated binaries
+.env
+.env.*
+!.env.example
+*.bin
+*.elf
+*.map
+*.o
+*.obj
+*.pdb
+*.pyc
+__pycache__/
